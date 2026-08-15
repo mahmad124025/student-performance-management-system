@@ -21,3 +21,7 @@ A C++ console application for tracking and managing student academic records and
 1. Clone the repository
 2. Compile: `g++ SPMS.cpp -o output`
 3. Run: `./output`
+
+## Contributors
+- Muhammad Ahmad (me)
+- Muhammad Ahmad (project partner)
