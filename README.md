@@ -1,6 +1,6 @@
 # Student Performance Management System
 
-A console-based C++ application (CS118 coursework project) for managing student academic records — supports adding, updating, deleting, and analyzing student performance with file persistence.
+A C++ console application for tracking and managing student academic records and performance, developed with a project partner as part of my Programming Fundamentals coursework.
 
 ## Features
 - Add, update, and delete student records (roll number, name, section, marks)
